@@ -1,0 +1,22 @@
+touch-> create a file (automation)
+ls -ltr-> list all the files (more details)
+cat-> view the file
+chmod-> change the permissions of a file
+nano-> Create and open the file
+df -h-> disk usage
+htop/top-> current cpu/ memory usage
+mkdir-> creating the directory
+pwd-> current working directory
+rm -rf-> deleting a folder
+free -g-> free up memory
+set -x-> running the code in debug mode
+ps -ef-> all the processes running
+awk-> pattern scanning in a string
+curl-> retrive anything from the internet (share the output)
+wget-> download the file (store it)
+find / -name pam.d-> find the entire file system for pam.d file
+trap-> trapping signals
+wc -l-> word count
+
+nslookup-> queries DNS record for domain name
+dig-> query DNS name server + diagnose DNS issues + retrive DNS specific record
